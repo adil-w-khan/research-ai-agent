@@ -1,0 +1,26 @@
+--- Research Output ---
+Timestamp: 2026-01-17 22:32:10
+
+Southeast Asia population (2024) - quick reference
+
+Region-wide populations (2024):
+- ASEAN total population (all member states): approximately 686.1 million (UN estimates for 2024; reported by Worldometer)
+- Southeast Asia region total: approximately 695.15 million (UN estimates as of 2024-07-01)
+
+Notable country totals (approximate 2024 estimates):
+- Indonesia: ~275 million
+- Philippines: ~117 million
+- Vietnam: ~98–101 million
+- Thailand: ~70 million
+- Myanmar: ~55 million
+- Malaysia: ~34 million
+- Cambodia: ~17 million
+- Laos: ~7.5 million
+- Singapore: ~5.9 million
+- Brunei: ~0.5 million
+
+Notes:
+- Figures vary by source and reference date. For official numbers, consult UN Population Division estimates (World Population Prospects 2024).
+
+This data was saved to a timestamped text file for convenience.
+
